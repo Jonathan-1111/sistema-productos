@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema Productos</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Sistema de Productos</h1>
+
+    <form id="formulario">
+
+        <input type="text"
+        id="nombre"
+        placeholder="Nombre">
+
+        <input type="number"
+        id="precio"
+        placeholder="Precio">
+
+        <input type="text"
+        id="categoria"
+        placeholder="Categoría">
+
+        <button type="submit">
+            Guardar
+        </button>
+
+    </form>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Nombre</th>
+                <th>Precio</th>
+                <th>Categoría</th>
+                <th>Acciones</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="tablaProductos">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
